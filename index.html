@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>כרומוזומים - גוף האדם</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 24px;
+            min-height: 100vh;
+            box-sizing: border-box;
+            background-color: transparent;
+        }
+
+        .background-image {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.75;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .page-layout {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section,
+        aside {
+            padding: 24px;
+            background-color: #ffffffd9;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1,
+        h2 {
+            color: #333;
+            margin-top: 0;
+        }
+
+        p,
+        li {
+            color: #444;
+        }
+
+        .dna-illustration {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 16px auto;
+            border-radius: 6px;
+        }
+
+        .glossary {
+            margin: 0;
+            padding-right: 20px;
+        }
+
+        .glossary li {
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 760px) {
+            body {
+                padding: 14px;
+            }
+
+            .page-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body dir="rtl">
+    <img class="background-image" src="image.jpeg" alt="">
+    <main class="page-layout">
+        <section>
+            <h1>כרומוזומים</h1>
+            <p>הכרומוזומים הם מבנים בתוך התא שמכילים את המידע הגנטי שלנו. הם מורכבים מ-DNA וחלבונים, ומסייעים בתהליך ההורשה של תכונות מהורים לצאצאים.</p>
+            <p>בכל תא בגוף האדם יש 46 כרומוזומים, המחולקים ל-23 זוגות. כל זוג מכיל כרומוזום אחד מהאם וכרומוזום אחד מהאב. בתאי הרבייה (ביצית וזרע) יש 23 כרומוזומים.</p>
+            <p>זוג כרומוזומים הנושאים את אותם הגנים באותו סדר נקראים כרומוזומים הומולוגיים. צורת הביטוי של הגנים יכולה להיות שונה, למשל צבע עיניים או צורת אף.</p>
+            <p>מולקולת ה-DNA בנויה כמו סולם לולייני: השלבים הם הבסיסים, והעמודים (הצדדים) מורכבים מסוכר ומקבוצת זרחן.</p>
+            <p>הבסיסים הם: A – אדנין, T – תימין, C – ציטוזין, G – גואנין. הבסיסים מופיעים בזוגות קבועים: A–T ו-C–G.</p>
+            <p>רצף הבסיסים קובע אילו חומצות אמיניות ייווצרו לבניית החלבון. לדוגמה, הרצף ATG מקודד לחומצה האמינית מתיונין.</p>
+            <p>מולקולת ה-DNA יחד עם חלבונים מרכיבה את הכרומוזום. חשוב להבדיל בין שני תפקידי החלבונים: ה-DNA מכיל את ההוראות לבניית החלבונים שמתפקדים בגוף, וכדי שמולקולת ה-DNA הארוכה תיכנס לגרעין התא היא מתלפפת סביב חלבוני אריזה מיוחדים. יחד הם יוצרים את הכרומוזום.</p>
+            <h2>מבנה מולקולת DNA</h2>
+            <img class="dna-illustration" src="DNA.jpeg" alt="איור של סליל DNA עם בסיסים, סוכר וקבוצות זרחה">
+        </section>
+        <aside>
+            <h2>מושגים</h2>
+            <ul class="glossary">
+                <li><strong>דיגוטה</strong> – ביצית מופרית, חיבור של תא זרע עם תא ביצית.</li>
+                <li><strong>אלל</strong> – צורת ביטוי (גרסה) של גן לתכונה מסוימת.</li>
+                <li><strong>אלל דומיננטי</strong> – אלל שבא לידי ביטוי בכל מצב שבו הוא נמצא.</li>
+                <li><strong>אלל רצסיבי</strong> – אלל שבא לידי ביטוי רק כשאין אלל דומיננטי (כלומר, כשיש שני אללים רצסיביים).</li>
+                <li><strong>גנוטיפ</strong> – הרכב האללים של היצור לתכונה מסוימת.</li>
+                <li><strong>פנוטיפ</strong> – התכונה שבאה לידי ביטוי בפועל.</li>
+                <li><strong>תאים דיפלואידיים</strong> – תאים בעלי מערכת כפולה (זוגות) של כרומוזומים, כמו תאי גוף.</li>
+                <li><strong>תאים הפלואידיים</strong> – תאים בעלי מערכת יחידה (בודדים, ללא זוגות) של כרומוזומים, כמו תאי רבייה.</li>
+                <li><strong>הומוזיגוט</strong> – מצב שבו שני האללים לתכונה זהים.</li>
+                <li><strong>הטרוזיגוט</strong> – מצב שבו שני האללים לתכונה שונים.</li>
+            </ul>
+        </aside>
+    </main>
+</body>
+</html>
